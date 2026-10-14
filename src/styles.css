@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --color-bg: #121814;
+  --color-surface: #1b2420;
+  --color-raised: #31423a;
+  --color-fg: #e7f0e4;
+  --color-muted: #93a59a;
+  --color-line: #33423a;
+  --color-watch: #d7a441;
+  --color-warn: #e07a3d;
+  --color-emerg: #d4533c;
+  --color-ok: #8eae86;
+  --radius-card: 1rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, color-mix(in srgb, var(--color-watch) 16%, transparent), transparent 55%),
+      var(--color-bg);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  select {
+    color-scheme: dark;
+  }
+}
+
+@utility desk-card {
+  background: color-mix(in srgb, var(--color-surface) 92%, black);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+}

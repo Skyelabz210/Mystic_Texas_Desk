@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "MYSTIC Texas Desk",
+      "hasCanvas": false,
+      "bodyTextLen": 5366,
+      "bodyTextHash": "a1af135271052e101fbdd18b81e1f7714a61bb1f288905487a271fca7195b6f2",
+      "bodyTextPrefix": "MYSTIC TEXAS DESK Kerrville Hill Country. Guadalupe River basin.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "MYSTIC Texas Desk",
+      "hasCanvas": false,
+      "bodyTextLen": 5419,
+      "bodyTextHash": "fe2f45d17c1c5687a69b87563aba18bbf213a51f9f24cf023dc8a310b8ff4077",
+      "bodyTextPrefix": "MYSTIC TEXAS DESK Kerrville Hill Country. Guadalupe River basin.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
